@@ -1,0 +1,870 @@
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f4f5f8;color:#222831;font-family:Roboto,"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased}body{min-width:320px;font-size:14px}button,input,select{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}input,select{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #4b70ee;outline-offset:2px}.hidden{display:none!important}.app-shell{position:relative;min-height:100dvh;width:min(100%,576px);margin:0 auto;background:#fff;box-shadow:0 0 28px #1f2c4010;overflow:clip}.topbar{position:sticky;top:0;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:calc(58px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 14px 0;background:#fff;border-bottom:1px solid #f0f1f3}.topbar-start{min-width:0;display:flex;align-items:center}.order-switch{display:flex;align-items:center;gap:23px;min-width:0}.order-switch button{border:0;padding:8px 0;background:none;color:#a3a5ac;font-size:19px;font-weight:600;white-space:nowrap}.order-switch button.selected{color:#222831;font-weight:700}.topbar h1{font-size:23px;line-height:1.1;margin:0;font-weight:700;letter-spacing:-.03em}.topbar-actions{display:flex;align-items:center;gap:7px;flex:none}.header-icon{display:grid;place-items:center;width:43px;height:43px;border:0;border-radius:50%;background:#fff;color:#323945;font-size:26px;line-height:1}#searchButton{position:relative;font-size:0}#searchButton:before{content:"";position:absolute;left:12px;top:11px;width:13px;height:13px;border:2px solid #343a44;border-radius:50%}#searchButton:after{content:"";position:absolute;left:26px;top:26px;width:9px;height:2px;border-radius:2px;background:#343a44;transform:rotate(47deg)}.header-icon:active{background:#f2f4fa}.header-icon:last-child{font-size:24px}.search-panel{position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:14;height:48px;margin:0;padding:5px 15px;display:flex;align-items:center;gap:9px;background:#fff;border-bottom:1px solid #eceef1;color:#4d6ca9}.search-panel>span{font-size:24px}.search-panel input{flex:1;min-width:0;border:0;background:transparent;outline:0;font-size:15px}.search-clear{width:34px;height:34px;border:0;background:transparent;color:#89909b;font-size:23px}.quote-strip{position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:10;display:flex;align-items:stretch;min-height:88px;width:100%;overflow-x:auto;background:#fff;border-bottom:1px solid #eceef1;scrollbar-width:none}.quote-strip::-webkit-scrollbar{display:none}.quote-item{position:relative;flex:1 1 50%;min-width:0;padding:15px 14px 11px 18px}.quote-divider{border-left:1px solid #eceef1}.quote-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}.quote-top strong{font-size:14px;font-weight:600;color:#565b65}.expiry-tag{padding:4px 7px;border-radius:3px;background:#f1f1f6;color:#656977;font-size:11px;white-space:nowrap}.quote-values{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.quote-values strong{color:#21937b;font-size:16px;font-weight:700}.quote-values span{color:#9598a1;font-size:14px}.sim-data-mark{position:absolute;right:8px;bottom:1px;color:#b0b4bb;font-size:7px;letter-spacing:.08em;opacity:.7}main#screen{min-height:calc(100dvh - 222px);padding:0 0 26px;background:#fff}.orders-toolbar{height:62px;padding:0 17px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #f0f1f3;background:#fff}.toolbar-left,.toolbar-right{display:flex;align-items:center;gap:13px;min-width:0}.toolbar-right{gap:17px}.toolbar-icon{width:36px;height:38px;border:0;background:none;color:#5c77b5;font-size:25px;line-height:1}.toolbar-icon[data-action="toggle-search"]{position:relative;font-size:0}.toolbar-icon[data-action="toggle-search"]:before{content:"";position:absolute;left:9px;top:9px;width:13px;height:13px;border:2px solid #5c77b5;border-radius:50%}.toolbar-icon[data-action="toggle-search"]:after{content:"";position:absolute;left:23px;top:23px;width:9px;height:2px;border-radius:2px;background:#5c77b5;transform:rotate(47deg)}.text-action{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0;border:0;background:none;color:#5978bb;font-size:13px;font-weight:700;letter-spacing:.02em;white-space:nowrap}.text-action>span{font-size:21px;line-height:1}.shield-icon{font-size:24px!important}.filter-strip{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:9px 15px;border-bottom:1px solid #eff0f2;background:#fff}.filter-strip button{border:1px solid #e4e7ec;border-radius:18px;padding:7px 13px;background:#fff;color:#69717f;font-size:12px;white-space:nowrap}.filter-strip button.active{border-color:#5678dc;background:#edf2ff;color:#4364cb;font-weight:700}.positions-list{background:#fff}.swipe-wrap{position:relative;overflow:hidden;background:#fff;border-bottom:1px solid #f0f1f3}.position-row{position:relative;z-index:1;width:100%;min-height:138px;padding:17px 17px 16px;background:#fff;transition:transform .18s ease;touch-action:pan-y}.position-row.revealed{transform:translateX(-116px)}.position-first-line,.position-second-line,.position-third-line{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}.position-first-line{min-height:27px}.inline-name{min-width:30px;max-width:70%;padding:0;border:0;border-bottom:1px solid transparent;background:transparent;color:#242832;font-size:20px;line-height:27px;font-weight:500;text-overflow:ellipsis}.inline-name:focus{border-bottom-color:#5b7df0;outline:0}.row-pnl{flex:none;border:0;padding:0;background:transparent;font-size:19px;line-height:25px;font-weight:500;white-space:nowrap}.positive{color:#198d77!important}.negative{color:#b95359!important}.neutral{color:#75808d!important}.position-second-line{margin-top:9px;min-height:25px}.lot-average{display:flex;align-items:center;gap:8px;min-width:0;color:#737780;font-size:17px;white-space:nowrap}.lot-average label{display:flex;align-items:center;gap:3px}.inline-quantity,.inline-average{height:27px;padding:0;border:0;border-bottom:1px solid transparent;background:transparent;color:#62656d;font-size:17px;line-height:24px}.inline-quantity{width:30px;text-align:center}.inline-average{width:91px}.currency-input{color:#737780}.inline-quantity:focus,.inline-average:focus{border-bottom-color:#5b7df0;outline:0}.inline-quantity::-webkit-inner-spin-button,.inline-quantity::-webkit-outer-spin-button,.inline-average::-webkit-inner-spin-button,.inline-average::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.inline-quantity,.inline-average{-moz-appearance:textfield}.dot-separator{color:#696d75}.ltp-tap{max-width:54%;overflow:hidden;border:0;padding:0;background:transparent;color:#666b75;font-size:15px;line-height:24px;text-overflow:ellipsis;white-space:nowrap}.ltp-tap span{font-weight:500}.position-third-line{margin-top:10px;min-height:25px}.position-tags{display:flex;align-items:center;gap:6px;min-width:0;overflow:hidden}.side-chip{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:22px;padding:0 8px;border:0;border-radius:3px;background:#fff0f0;color:#c66a70;font-size:11px;font-weight:700}.side-chip.buy{background:#e9f8f3;color:#179278}.side-chip.sell{background:#fff0f0;color:#c66a70}.product-chip{height:23px;max-width:130px;padding:0 7px;border:0;border-radius:3px;background:#f2f3f5;color:#747982;font-size:11px;font-weight:700;appearance:none;-webkit-appearance:none}.lot-size-note{color:#51555e;font-size:12px;white-space:nowrap}.exit-market{flex:none;border:0;padding:5px 0 5px 7px;background:none;color:#5877b6;font-size:13px;font-weight:700;white-space:nowrap}.delete-swipe{position:absolute;z-index:0;right:0;top:0;bottom:0;width:116px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:0;background:#ee5961;color:#fff;font-size:12px}.delete-swipe span{font-size:20px}.orders-footnote{padding:14px 17px 28px;color:#a4a8b0;font-size:9px;letter-spacing:.07em}.empty-screen{min-height:calc(100dvh - 355px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:35px 28px 90px;text-align:center;background:#fff}.empty-chart{width:76px;height:76px;margin-bottom:14px;display:grid;place-items:center;color:#75a8f0;font-size:42px}.empty-screen h2{margin:0 0 7px;color:#414650;font-size:18px;font-weight:700}.empty-screen p{max-width:300px;margin:0 0 18px;color:#8a8e97;font-size:13px;line-height:1.5}.button{min-height:45px;padding:0 17px;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:700;letter-spacing:.025em}.button-primary{background:#4f69e9;color:#fff;box-shadow:0 3px 9px #4f69e92e}.button-outline{border-color:#7994d0;background:#fff;color:#4f6eae}.button-danger{background:#df4f58;color:#fff}.button-wide{width:100%;margin-top:16px}.button:disabled{opacity:.55;cursor:not-allowed}.position-total{position:fixed;z-index:12;left:50%;bottom:calc(69px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(100%,576px);background:#eff9f4;border-top:1px solid #eaf1ed;color:#41464f}.position-total.total-negative{background:#fff3f3}.total-bar-main{width:100%;height:51px;display:flex;align-items:center;gap:11px;padding:0 22px;border:0;background:transparent;text-align:left}.total-check{width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:#32a68c;color:#fff;font-size:14px;font-weight:700}.total-negative .total-check{background:#e9535b}.total-bar-main strong{font-size:16px}.total-bar-main b{margin-left:auto;font-size:17px;font-weight:700;white-space:nowrap}.total-chevron{color:#747b86;font-size:20px;transition:transform .15s}.total-chevron.expanded{transform:rotate(180deg)}.total-detail{display:flex;justify-content:space-between;gap:8px;padding:0 17px 11px;color:#747b86;font-size:10px}.mobile-nav{position:fixed;z-index:13;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,576px);min-height:calc(69px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;padding:4px 5px max(5px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #ebedf0;box-shadow:0 -3px 12px #202a3b08}.nav-tab{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;border:0;background:none;color:#4d545e}.nav-icon{width:37px;height:34px;display:grid;place-items:center;border-radius:0;background:transparent;font-size:22px;line-height:1}.tab-svg{display:block;width:27px;height:29px;overflow:visible}.tab-svg:not(.tab-svg-filled){fill:none;stroke:currentColor;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round}.tab-svg-filled{fill:currentColor;stroke:currentColor;stroke-width:1.3;stroke-linejoin:round}.wallet-rupee{fill:currentColor;stroke:none;font:600 9px Arial,sans-serif}.nav-label{font-size:9px;font-weight:500;letter-spacing:.015em;white-space:nowrap}.nav-tab.active{color:#455fd0}.nav-tab.active .nav-icon{background:transparent;color:#455fd0}.nav-tab.active .nav-label{font-weight:700}.toast-root{position:fixed;z-index:120;left:50%;bottom:calc(148px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(calc(100% - 30px),420px);pointer-events:none}.toast{padding:12px 15px;border-radius:10px;background:#27364a;color:#fff;font-size:13px;box-shadow:0 5px 18px #11182726;text-align:center}.toast-error{background:#aa3f48}.sheet-scrim{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-end;justify-content:center;background:#11182754}.native-sheet{width:min(100%,576px);max-height:calc(91dvh - env(safe-area-inset-top));overflow-y:auto;padding:9px 20px calc(22px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0;background:#fff;box-shadow:0 -12px 36px #0d172326;overscroll-behavior:contain}.sheet-grabber{width:38px;height:4px;margin:0 auto 17px;border-radius:5px;background:#d9dce2}.sheet-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}.sheet-heading h2{margin:0;color:#212630;font-size:19px;font-weight:700}.sheet-heading p{margin:5px 0 0;color:#8a8f98;font-size:12px}.sheet-close{width:34px;height:34px;border:0;border-radius:50%;background:#f3f4f6;color:#717782;font-size:24px;line-height:1}.sheet-actions{display:flex;gap:9px;margin-top:18px}.sheet-actions .button{flex:1}.confirm-copy,.form-intro{color:#666d78;font-size:14px;line-height:1.55}.field-block{min-width:0;margin:0 0 14px}.field-block label{display:block;margin-bottom:7px;color:#555c68;font-size:11px;font-weight:700;letter-spacing:.04em}.field-block input,.field-block select,.ltp-set-row input{width:100%;height:46px;padding:0 12px;border:1px solid #dce1e8;border-radius:9px;background:#fff;font-size:16px;outline:none}.field-block input:focus,.field-block select:focus,.ltp-set-row input:focus{border-color:#5b7df0;box-shadow:0 0 0 3px #5879ed20}.entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 11px}.entry-kind-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 16px;padding:4px;border-radius:9px;background:#f1f3f7}.entry-kind-switch span{padding:10px 6px;border-radius:7px;color:#747b87;text-align:center;font-size:12px;font-weight:700}.entry-kind-switch span.selected{background:#fff;color:#4565d2;box-shadow:0 1px 4px #1621371a}.entry-live-preview{padding:12px 13px;border-radius:8px;background:#f2f6ff;color:#4b66bf;font-size:13px;font-weight:600}.ltp-set-row{display:grid;grid-template-columns:minmax(0,1fr) 77px;gap:8px}.ltp-set-row input{height:53px;border:2px solid #4e72da;font-size:20px}.ltp-set-row .button{height:53px;min-height:53px}.form-section-title{margin:23px 0 17px;font-size:16px;font-weight:700}.inline-hint{margin:2px 0 12px;color:#89909a;font-size:11px;line-height:1.45}.pnl-manual-fields,.pnl-range-fields{padding-top:18px}.mode-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:4px;border-radius:9px;background:#f0f2f6}.mode-options label{min-width:0}.mode-options input{position:absolute;opacity:0}.mode-options span{height:37px;display:grid;place-items:center;border-radius:7px;color:#78808d;font-size:10px;font-weight:700;white-space:nowrap}.mode-options input:checked+span{background:#fff;color:#3d62d4;box-shadow:0 1px 4px #16213718}.menu-scrim{position:fixed;inset:0;z-index:95;background:#10182713}.native-menu{position:absolute;top:calc(62px + env(safe-area-inset-top));right:max(9px,calc((100vw - 576px)/2 + 9px));width:min(294px,calc(100vw - 28px));padding:9px 0;border-radius:8px;background:#fff;box-shadow:0 8px 32px #202b3a32}.menu-section-title{padding:10px 15px 8px;color:#9197a1;font-size:11px}.menu-divider{margin-top:4px;border-top:1px solid #eceef1}.menu-item{width:100%;min-height:47px;display:flex;align-items:center;gap:11px;padding:8px 15px;border:0;background:#fff;color:#343a44;text-align:left;font-size:14px}.menu-item:active{background:#f5f7fa}.menu-item b{margin-left:auto;font-size:13px}.menu-symbol{width:20px;color:#6f7b91;text-align:center;font-size:18px}.menu-arrow{color:#969ca4}.menu-back{border-bottom:1px solid #eef0f3;font-weight:700}.menu-back span{font-size:21px}.filter-strip button,.header-icon,.toolbar-icon,.nav-tab,.side-chip,.exit-market{touch-action:manipulation}.screen-kicker{display:block;color:#a0a5ae;font-size:10px;font-weight:700;letter-spacing:.09em}.home-intro{padding:25px 21px 24px;background:linear-gradient(145deg,#f5f7ff,#fff)}.home-intro h2{margin:11px 0 7px;color:#28303c;font-size:27px;line-height:1.15;letter-spacing:-.04em}.home-intro p{margin:0 0 17px;color:#818894;font-size:13px}.home-intro .button span{margin-left:8px}.summary-card{margin:15px 16px;padding:17px;border-radius:13px;background:#243d81;color:#fff}.summary-label{display:flex;justify-content:space-between;color:#d5ddfa;font-size:10px;font-weight:700;letter-spacing:.08em}.summary-label span{padding:4px 6px;border:1px solid #ffffff42;border-radius:4px;font-size:8px}.summary-card>strong{display:block;margin:10px 0 17px;font-size:25px}.summary-card .positive,.summary-card .negative{color:#fff!important}.summary-meta{display:flex;justify-content:space-between;padding-top:10px;border-top:1px solid #ffffff36;color:#d5ddfa;font-size:11px}.summary-meta b{color:#fff}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:21px 17px 10px}.section-heading h2{margin:0;font-size:16px}.section-heading>span{color:#9ca2ac;font-size:10px}.section-heading button{border:0;background:none;color:#5271c3;font-size:12px;font-weight:700}.home-market-list,.plain-list,.report-menu-list,.report-summary-list{background:#fff}.home-market-row,.watchlist-row,.holding-row,.report-record{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 17px;border-bottom:1px solid #f0f1f3}.home-market-row>div:first-child,.watch-symbol,.holding-row>div:first-child,.report-record>div{display:grid;gap:4px;min-width:0}.home-market-row strong,.watch-symbol b,.holding-row b,.report-record b{font-size:14px}.home-market-row small,.watch-symbol small,.holding-row small,.report-record small{color:#969ba4;font-size:11px}.home-market-value,.watch-price,.holding-row>div:last-child{display:grid;gap:4px;text-align:right;white-space:nowrap}.home-market-value b,.watch-price b{font-size:13px}.home-market-value span,.watch-price span{font-size:11px}.compact-empty{margin:10px 16px;padding:22px 15px;border-radius:8px;background:#f8f9fb;color:#8c929d;text-align:center;font-size:13px}.page-section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 20px 16px}.page-section-head h2{margin:5px 0 0;color:#242a34;font-size:22px;letter-spacing:-.03em}.round-action,.chevron-button{width:41px;height:41px;display:grid;place-items:center;border:0;border-radius:50%;background:#f1f4ff;color:#4c6fd6;font-size:22px}.icon-text-button{width:37px;height:37px;border:0;background:none;color:#7d8694;font-size:22px}.remove-watch{color:#b85b60}.balance-summary{margin:17px 16px 20px;padding:19px;border-radius:12px;background:#f5f7ff}.balance-summary>strong{display:block;margin:7px 0 19px;color:#26314d;font-size:26px}.portfolio-overview{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:13px;border-top:1px solid #e4e8f2}.portfolio-overview>div{display:grid;gap:5px}.portfolio-overview small{color:#9298a3;font-size:11px}.portfolio-overview b{font-size:14px}.account-balance{padding:12px 20px 22px}.account-balance .page-section-head{padding:0}.account-balance .page-section-head h2{margin-top:24px;font-size:15px;font-weight:500;letter-spacing:0}.chevron-button{width:30px;height:35px;background:none;font-size:32px}.balance-edit-value{display:block;max-width:100%;margin:11px 0 7px;padding:0;border:0;background:none;color:#202630;text-align:left;font-size:36px;line-height:1.15;font-weight:600;letter-spacing:-.04em}.updated-tag{display:inline-flex;align-items:center;gap:6px;margin:9px 0 22px;padding:8px 11px;border-radius:6px;background:#f1f2f5;color:#777e89;font-size:11px}.account-actions{display:grid;grid-template-columns:1fr 1fr;gap:13px}.account-actions .button{height:72px;font-size:14px;letter-spacing:.08em}.account-actions .button-primary{box-shadow:0 3px 7px #4f69e944}.account-cards{display:grid;grid-template-columns:1fr 1fr;margin-top:7px;border-top:8px solid #f4f5f7;border-bottom:8px solid #f4f5f7}.feature-card{min-height:222px;padding:21px 17px 18px;border:0;background:#fff;text-align:left}.feature-card+ .feature-card{border-left:1px solid #eceef1}.feature-icon{width:43px;height:43px;display:grid;place-items:center;margin:0 0 19px;border-radius:50%;font-size:23px}.feature-icon.teal{background:#ecfbf8;color:#26a997}.feature-icon.violet{background:#f6f1ff;color:#9669db}.feature-card strong{display:block;color:#4265b7;font-size:13px;white-space:nowrap}.feature-card strong span{margin-left:5px;font-size:18px}.feature-card p{margin:13px 0 0;color:#777e89;font-size:13px;line-height:1.55}.profile-row{width:100%;min-height:89px;display:flex;align-items:center;gap:14px;padding:13px 20px;border:0;border-bottom:8px solid #f3f4f6;background:#fff;text-align:left}.profile-avatar{width:59px;height:59px;display:grid;place-items:center;border-radius:50%;background:#3263d4;color:#fff;font-size:18px;font-weight:600}.profile-row>span:nth-child(2){display:grid;gap:5px}.profile-row b{font-size:17px}.profile-row b em{padding:3px 5px;border-radius:4px;background:#eef2ff;color:#4f6ed0;font-size:8px;font-style:normal;vertical-align:2px}.profile-row small{color:#9a9fa7;font-size:13px}.profile-chevron{margin-left:auto;color:#c4c8cf;font-size:24px}.account-reports{padding:21px 0 0}.account-reports-head{padding:0 20px 17px}.account-reports-head h2{margin:0 0 7px;font-size:20px;letter-spacing:-.02em}.account-reports-head p{margin:0;color:#999ea7;font-size:14px}.report-menu-row{width:100%;min-height:76px;display:flex;align-items:center;gap:13px;padding:12px 20px;border:0;border-top:1px solid #f1f2f4;background:#fff;text-align:left}.report-menu-icon{width:32px;flex:none;color:#9aa1aa;text-align:center;font-size:22px}.report-menu-row>span:nth-child(2){display:grid;gap:4px}.report-menu-row b{color:#424954;font-size:14px}.report-menu-row small{color:#9b9fa7;font-size:11px;line-height:1.3}.report-menu-row .profile-chevron{font-size:19px}
+.inline-name{color:#2c3037;font-size:20px;font-weight:400;letter-spacing:0}
+.inline-contract-name{display:flex;align-items:baseline;flex:1 1 auto;min-width:0;max-width:calc(100% - 78px);overflow:hidden;padding:0;border:0;border-bottom:1px solid transparent;background:transparent;color:#252b34;white-space:nowrap;line-height:27px;font-size:clamp(17px,5.1vw,21px);font-weight:400;cursor:text}
+.inline-contract-name:focus{border-bottom-color:#5b7df0;outline:0}
+.contract-ticker{flex:none;color:#252b34;font-weight:500}
+.contract-details{min-width:0;overflow:hidden;margin-left:5px;color:#515760;font-size:.94em;font-weight:400;text-overflow:ellipsis}
+.change-pct-tap.range-mode{text-decoration:none}
+body.account-active .topbar{display:none}
+@media(max-width:370px){.account-cards{margin-left:11px;margin-right:11px;gap:7px}.feature-card{padding-left:9px;padding-right:9px}.account-reports,.profile-row{margin-left:11px;margin-right:11px;width:calc(100% - 22px)}.inline-contract-name{font-size:17px}.contract-details{margin-left:4px}}
+
+/* Shared phone typography keeps Android WebView text consistent across row types. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.position-first-line{--position-name-size:clamp(17px,5.1vw,21px)}
+.inline-name,.inline-contract-name,.inline-contract-name .contract-ticker{font-size:var(--position-name-size);font-weight:500;line-height:27px}
+textarea.inline-name{height:27px;min-height:27px;font-size:var(--position-name-size);font-weight:500;line-height:27px;letter-spacing:normal;resize:none;overflow:hidden}
+.contract-details{font-size:calc(var(--position-name-size) - 3px)}
+.lot-average{color:#252b34}
+.quantity-mode-chip{color:#8a909b}
+.inline-quantity,.inline-average,.currency-input,.dot-separator,.ltp-tap{color:#252b34}
+.lot-size-note{color:#252b34;font-weight:600}
+.change-pct-tap,.change-pct-tap:focus,.change-pct-tap:active,.change-pct-tap.range-mode{text-decoration:none}
+@media(max-width:370px){.position-first-line{--position-name-size:17px}}
+.quantity-entry{flex:0 0 98px;width:98px;min-width:98px}
+.quantity-entry .quantity-mode-chip{flex:0 0 32px;width:32px;min-width:32px;padding:0 2px}
+.quantity-entry .inline-quantity,.quantity-entry.quantity-entry-units .inline-quantity{flex:0 0 64px;width:64px;min-width:64px;text-align:center}
+
+/* Final exited-position rows: light, compact layout matching the supplied Stock/Option screenshots. */
+.closed-position-row{min-height:138px;padding:22px 22px 18px;background:#fff;border-bottom:1px solid #f0f1f3;color:#9aa0aa}
+.closed-position-top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+.closed-position-name{min-width:0;overflow:hidden;color:#9aa0aa;font-size:clamp(17px,4.8vw,21px);font-weight:400;white-space:nowrap;text-overflow:ellipsis}
+.closed-position-pnl{flex:none;font-size:clamp(17px,4.8vw,21px);font-weight:500;white-space:nowrap}
+.closed-position-middle{display:flex;align-items:center;gap:9px;min-height:28px;margin-top:8px;color:#9aa0aa;font-size:clamp(14px,4vw,17px);white-space:nowrap}
+.closed-dot{color:#9aa0aa}
+.closed-product{padding:5px 10px;border-radius:8px;background:#f4f5f7;color:#747b86;font-size:12px;font-weight:700}
+.closed-ltp{margin-left:auto;overflow:hidden;text-overflow:ellipsis;text-align:right}
+.closed-position-prices{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px;color:#9aa0aa;font-size:clamp(13px,3.8vw,16px);white-space:nowrap}
+.closed-position-prices span{overflow:hidden;text-overflow:ellipsis}
+
+/* Exited positions remain full-strength (not faded); keep option contract details compact. */
+.closed-position-row{color:#454c57!important;opacity:1!important}
+.closed-position-name{color:#303743!important;font-weight:500!important}
+.closed-position-name .contract-ticker{font-size:inherit;font-weight:500;color:#303743}
+.closed-position-name .contract-details{font-size:.78em!important;font-weight:400!important;color:#747b86!important;margin-left:4px}
+.closed-position-middle{color:#858c97!important}
+.closed-position-prices{color:#858c97!important}
+.closed-position-pnl.positive{color:#159879!important}
+.closed-position-pnl.negative{color:#d64a50!important}
+
+/* White backgrounds for controls */
+.quantity-mode-switch, .quantity-mode-switch span, .quantity-mode-switch input:checked + span, .quantity-mode-chip, .quantity-mode-chip:active, .product-chip, .quantity-mode-select {
+  background-color: #fff !important; box-shadow: none !important;
+}
+
+@media(max-width:430px){.inline-name{flex:1;max-width:none;font-size:17px}.row-pnl{font-size:16px}.position-second-line{gap:4px}.lot-average{flex:1;gap:4px;font-size:14px}.inline-quantity{width:24px;font-size:14px}.inline-average{width:75px;font-size:14px}.ltp-tap{flex:0 1 52%;max-width:52%;min-width:0;font-size:12px}.quote-item{padding:15px 7px 11px 9px}.quote-top strong{font-size:11px}.expiry-tag{font-size:8px;padding:3px 4px}.quote-values{gap:3px}.quote-values strong{font-size:12px}.quote-values span{font-size:9px;letter-spacing:-.025em}.sim-data-mark{font-size:5px}.search-panel:not(.hidden)+.quote-strip{top:calc(106px + env(safe-area-inset-top))}}
+@media(max-width:380px){.topbar{padding-left:10px;padding-right:9px}.order-switch{gap:16px}.order-switch button{font-size:18px}.header-icon{width:38px;height:40px}.quote-item{min-width:232px;padding-left:13px;padding-right:10px}.quote-values{gap:5px}.quote-values strong{font-size:15px}.quote-values span{font-size:12px}.orders-toolbar{padding:0 11px}.toolbar-right{gap:9px}.text-action{font-size:11px}.position-row{padding-left:13px;padding-right:13px}.inline-name{font-size:18px}.row-pnl{font-size:17px}.lot-average{gap:5px;font-size:15px}.inline-quantity,.inline-average{font-size:15px}.inline-average{width:78px}.ltp-tap{font-size:12px}.exit-market{font-size:11px}.product-chip{max-width:95px}.lot-size-note{font-size:10px}.nav-label{font-size:8px}}
+@media(min-width:577px){body{padding:0 0 0}.app-shell{min-height:100dvh}.sheet-scrim{align-items:center;padding:20px}.native-sheet{max-height:88dvh;border-radius:18px;padding-bottom:25px}.native-menu{right:max(12px,calc((100vw - 576px)/2 + 12px))}.topbar{padding-left:19px;padding-right:19px}.positions-active .position-total,.positions-active .mobile-nav{box-shadow:0 0 22px #141b2520}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* ==========================================================
+   --- STRICTLY MOBILE ORDERS PAGE OVERRIDES (NO GLOBAL CHANGES) --- 
+   ========================================================== */
+@media (max-width: 768px) {
+  /* 1. BANKEX, NIFTY Strip (Fix Wrap & Free Space) */
+  .quote-strip { min-height: 48px !important; }
+  .quote-item { padding: 6px 8px 4px 10px !important; }
+  .quote-top { margin-bottom: 2px !important; }
+  .quote-top strong { font-size: 11px !important; }
+  .expiry-tag { font-size: 9px !important; padding: 2px 4px !important; margin-left: 4px !important;}
+  .quote-values { display: flex !important; flex-wrap: nowrap !important; align-items: baseline !important; gap: 4px !important; white-space: nowrap !important; }
+  .quote-values strong { font-size: 13px !important; }
+  .quote-values span { font-size: 10px !important; }
+  
+  /* 2. Order Actions Toolbar */
+  .orders-toolbar { height: 40px !important; padding: 0 12px !important; }
+  .toolbar-icon { font-size: 18px !important; width: 28px !important; height: 28px !important; }
+  .text-action { font-size: 11px !important; min-height: 30px !important; gap: 4px !important; }
+  .text-action > span { font-size: 15px !important; }
+  
+  /* 3. Active Positions */
+  .position-row { padding: 10px 12px !important; min-height: 85px !important; }
+  .position-first-line { min-height: 18px !important; margin-bottom: 2px !important; }
+  .inline-name, textarea.inline-name { font-size: 14px !important; height: 18px !important; min-height: 18px !important; line-height: 18px !important; }
+  .row-pnl { font-size: 14px !important; }
+  
+  /* Lock Line 2 elements */
+  .position-second-line { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; margin-top: 4px !important; }
+  .lot-average, .ltp-tap, .dot-separator { font-size: 12px !important; }
+  .inline-quantity { width: 25px !important; font-size: 12px !important; }
+  .inline-average { width: 55px !important; font-size: 12px !important; }
+  
+  /* Remove Box/Underline from Percentage Tag ONLY */
+  .change-pct-tap { text-decoration: none !important; background: transparent !important; box-shadow: none !important; border: none !important; padding: 0 !important; margin-left: 2px !important; font-size: 12px !important; }
+  
+  /* Lock Line 3 elements */
+  .position-third-line { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; margin-top: 6px !important; }
+  .exit-market { font-size: 10px !important; padding: 2px 4px !important; }
+  .side-chip, .product-chip, .quantity-mode-chip { font-size: 9px !important; height: 18px !important; padding: 0 4px !important; line-height: 18px !important;}
+  
+  /* 4. Exited Positions */
+  .closed-position-row { padding: 10px 12px !important; min-height: 85px !important; }
+  .closed-position-name, .closed-position-pnl { font-size: 14px !important; }
+  .closed-position-middle, .closed-position-prices { font-size: 12px !important; margin-top: 4px !important; }
+  .closed-product { font-size: 10px !important; padding: 2px 4px !important; height: 18px !important; }
+}
+
+/* Orders > Positions only: compact spacing, unboxed controls, and value-safe wrapping. */
+body.positions-active #screen .position-row {
+  min-height: 0 !important;
+  padding: 7px 12px 6px !important;
+}
+body.positions-active #screen .position-first-line {
+  min-height: 18px !important;
+  margin-bottom: 0 !important;
+}
+body.positions-active #screen .position-second-line {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  column-gap: 8px;
+  row-gap: 2px;
+  margin-top: 2px !important;
+}
+body.positions-active #screen .lot-average {
+  flex: 1 1 auto !important;
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+body.positions-active #screen .quantity-entry {
+  display: flex;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  gap: 3px;
+}
+body.positions-active #screen .quantity-entry .quantity-mode-chip {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  line-height: inherit !important;
+}
+body.positions-active #screen .quantity-entry .inline-quantity,
+body.positions-active #screen .quantity-entry.quantity-entry-units .inline-quantity {
+  flex: 0 0 var(--field-width, 24px) !important;
+  width: var(--field-width, 24px) !important;
+  min-width: var(--field-width, 24px) !important;
+  max-width: calc(100vw - 48px);
+  padding-right: 0;
+  padding-left: 0;
+}
+body.positions-active #screen .inline-average {
+  flex: 0 0 var(--field-width, 32px) !important;
+  width: var(--field-width, 32px) !important;
+  min-width: var(--field-width, 32px) !important;
+  max-width: calc(100vw - 48px);
+  padding-right: 0;
+  padding-left: 0;
+}
+body.positions-active #screen .ltp-group {
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  margin-left: auto;
+  white-space: nowrap;
+}
+body.positions-active #screen .ltp-tap {
+  flex: 0 1 auto;
+  max-width: none !important;
+  min-width: 0;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: nowrap;
+}
+body.positions-active #screen .change-pct-tap,
+body.positions-active #screen .change-pct-tap.range-mode {
+  flex: 0 0 auto;
+  margin-left: 2px;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+body.positions-active #screen .position-third-line {
+  min-height: 21px !important;
+  margin-top: 3px !important;
+}
+body.positions-active .position-total { padding: 0; }
+body.positions-active .total-bar-main {
+  height: 44px !important;
+  gap: 9px;
+  padding-right: 18px;
+  padding-left: 18px;
+}
+body.positions-active .total-check {
+  width: 21px;
+  height: 21px;
+  font-size: 13px;
+}
+body.positions-active .total-bar-main strong { font-size: 15px; }
+body.positions-active .total-bar-main b { font-size: 16px; }
+body.positions-active .total-detail { padding-bottom: 8px; }
+
+
+/* Reference Account screen: all overrides are limited to Account session. */
+body.account-active #screen .account-balance {
+  padding: 0 12px 8px;
+}
+body.account-active #screen .account-card-title {
+  margin: 0;
+  padding: 17px 16px;
+  background: transparent;
+  color: #24272c;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+body.account-active #screen .balance-content {
+  padding: 12px 16px 0;
+}
+body.account-active #screen .balance-label {
+  color: #858585;
+  font-size: 15px;
+}
+body.account-active #screen .balance-value-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+body.account-active #screen .balance-edit-value {
+  margin: 3px 0 8px;
+  color: #17191d;
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+body.account-active #screen .chevron-button {
+  flex: 0 0 30px;
+  color: #4b65b3;
+  font-size: 31px;
+}
+body.account-active #screen .updated-tag {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  margin: 7px 0 16px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  background: #f3f3f3;
+  color: #777d85;
+  font-size: 12px;
+}
+body.account-active #screen .account-actions {
+  gap: 8px;
+}
+body.account-active #screen .account-actions .button {
+  height: 58px;
+  min-height: 58px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+body.account-active #screen .account-actions .button-outline {
+  border-color: #c8cbd0;
+  color: #617693;
+  background: #fff;
+}
+body.account-active #screen .account-actions .button-primary {
+  background: #4f68df;
+  box-shadow: 0 3px 7px #4f69e944;
+}
+body.account-active #screen .account-cards {
+  margin: 8px 12px 0;
+  border: 0;
+  border-top: 8px solid #f4f5f6;
+  border-bottom: 8px solid #f4f5f6;
+  gap: 0;
+}
+body.account-active #screen .feature-card {
+  min-height: 222px;
+  padding: 20px 15px 18px;
+  border: 1px solid #f0f1f3;
+}
+body.account-active #screen .feature-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+}
+body.account-active #screen .feature-icon svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Align the two Account cards in one consistent icon → title → description sequence. */
+body.account-active #screen .feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+body.account-active #screen .feature-card > .feature-icon {
+  box-sizing: border-box;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 16px;
+}
+body.account-active #screen .feature-icon svg {
+  width: 28px;
+  height: 28px;
+}
+body.account-active #screen .feature-card[data-action="pledge-info"] .feature-icon svg {
+  transform: scale(1.048);
+}
+body.account-active #screen .feature-card > strong {
+  min-height: 18px;
+  margin: 0;
+  line-height: 18px;
+}
+body.account-active #screen .feature-card > p {
+  margin: 13px 0 0;
+}
+body.account-active #screen .profile-row {
+  box-sizing: border-box;
+  min-height: 90px;
+  margin: 0 12px;
+  width: calc(100% - 24px);
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 8px solid #f3f4f6;
+}
+body.account-active #screen .profile-avatar {
+  flex: 0 0 59px;
+  width: 59px;
+  height: 59px;
+  border-radius: 50%;
+  background: #3263d4;
+  color: #fff;
+}
+body.account-active #screen .profile-avatar svg {
+  width: 38px;
+  height: 46px;
+  overflow: visible;
+}
+body.account-active #screen .profile-avatar svg circle {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.2;
+}
+body.account-active #screen .profile-avatar svg path {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+body.account-active #screen .account-reports {
+  width: calc(100% - 24px);
+  margin: 0 12px;
+  padding: 0;
+}
+body.account-active #screen .account-reports-head {
+  padding: 14px 15px;
+  background: #f5f5f5;
+}
+body.account-active #screen .account-reports-head h2 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+body.account-active #screen .account-reports-head p {
+  font-size: 12px;
+}
+body.account-active #screen .account-reports .report-menu-row {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 76px;
+  gap: 12px;
+  padding: 12px 16px;
+  border-top: 1px solid #f0f1f3;
+}
+body.account-active #screen .report-menu-icon {
+  display: grid;
+  width: 30px;
+  height: 28px;
+  flex: 0 0 30px;
+  place-items: center;
+  color: #858b93;
+}
+body.account-active #screen .account-line-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+body.account-active #screen .account-more {
+  margin: 0 12px;
+  padding: 10px 0 16px;
+  border-top: 8px solid #f4f5f6;
+}
+body.account-active #screen .account-more .section-heading {
+  margin: 0;
+  padding: 14px 13px 8px;
+}
+body.account-active #screen .account-more .section-heading h2 {
+  font-size: 18px;
+}
+body.account-active #screen .snapshot-row {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 13px;
+  border-bottom: 1px solid #eceef0;
+  color: #858585;
+  font-size: 14px;
+}
+body.account-active #screen .snapshot-row b {
+  color: #292c31;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+body.account-active #screen .snapshot-row b.positive {
+  color: #25866e;
+}
+body.account-active #screen .account-more > .report-menu-row {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 70px;
+  padding: 12px 13px;
+  border-top: 0;
+  border-bottom: 1px solid #f0f1f3;
+}
+body.account-active #screen .account-more .quiet-action {
+  display: block;
+  width: calc(100% - 8px);
+  margin: 8px 4px 0;
+  padding: 13px 12px;
+  border: 1px solid #eceef0;
+  border-radius: 6px;
+  background: #fff;
+  color: #9a9da4;
+  font-size: 13px;
+}
+body.account-active #screen .account-more .quiet-action.danger-text {
+  margin-top: 10px;
+  color: #a8757a;
+}
+@media (max-width: 370px) {
+  body.account-active #screen .account-cards {
+    margin-right: 11px;
+    margin-left: 11px;
+  }
+  body.account-active #screen .feature-card {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+  body.account-active #screen .account-reports,
+  body.account-active #screen .profile-row {
+    margin-right: 11px;
+    margin-left: 11px;
+    width: calc(100% - 22px);
+  }
+}
+
+/* Reserve room above the fixed nav for the final Account controls. */
+body.account-active #screen .account-more {
+  padding-bottom: 92px;
+}
+
+
+/* Approved: remove middle separators from position details and retain responsive spacing. */
+body.positions-active #screen .position-row .dot-separator,
+body.positions-active #screen .closed-position-row .closed-dot {
+  display: none !important;
+}
+body.positions-active #screen .position-row .lot-average {
+  column-gap: clamp(6px, 1.8vw, 12px) !important;
+}
+body.positions-active #screen .closed-position-middle {
+  column-gap: clamp(6px, 1.8vw, 12px) !important;
+}
+
+
+/* Approved: exited position rows match the compact open-row size in Orders → Positions. */
+body.positions-active #screen .closed-position-row {
+  min-height: 0 !important;
+  padding: 7px 12px 6px !important;
+}
+body.positions-active #screen .closed-position-top {
+  min-height: 25px !important;
+}
+body.positions-active #screen .closed-position-middle {
+  min-height: 25px !important;
+  margin-top: 2px !important;
+}
+body.positions-active #screen .closed-position-prices {
+  min-height: 25px !important;
+  margin-top: 3px !important;
+}
+
+
+/* Restore the separator before Avg on open position rows only. */
+body.positions-active #screen .position-row .dot-separator {
+  display: inline !important;
+}
+
+
+/* Approved: tighten only the open-position Qty/Lots-to-Avg spacing. */
+body.positions-active #screen .position-row .lot-average {
+  column-gap: 4px !important;
+}
+
+
+/* Mobile-only fixes requested: reclaim excessive top inset and keep position details inside the screen. */
+@media (max-width: 576px) {
+  .topbar { min-height: 58px !important; padding-top: 0 !important; }
+  .search-panel { top: 58px !important; }
+  .quote-strip { top: 58px !important; }
+  .search-panel:not(.hidden) + .quote-strip { top: 106px !important; }
+  .position-row { min-height: 0 !important; padding: 10px 12px 9px !important; }
+  .position-second-line { gap: 5px !important; margin-top: 4px !important; }
+  .lot-average { flex: 1 1 auto; gap: 4px !important; font-size: 14px !important; }
+  .inline-quantity, .inline-average { font-size: 14px !important; }
+  .inline-average { width: 62px !important; }
+  .ltp-group { display: flex; flex: 0 1 43%; min-width: 0; justify-content: flex-end; align-items: center; gap: 2px; }
+  .ltp-tap { flex: 0 1 auto !important; max-width: 100% !important; min-width: 0 !important; }
+  .change-pct-tap { white-space: nowrap; }
+  .position-third-line { margin-top: 5px !important; }
+  .exit-market { font-size: 11px !important; }
+}
+
+/* User-approved mobile-only fixes: fit option contracts, strengthen stock symbols, and slightly enlarge Lots/Qty. */
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-contract-name {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    overflow: hidden !important;
+    white-space: nowrap !important;
+    text-overflow: ellipsis !important;
+    font-size: clamp(14px, 4.1vw, 19px) !important;
+    letter-spacing: -0.02em;
+  }
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker {
+    font-size: inherit !important;
+    font-weight: 600 !important;
+  }
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+    font-size: inherit !important;
+    font-weight: 400 !important;
+  }
+  body.positions-active #screen .position-first-line .inline-name:not(.inline-contract-name) {
+    color: #30343b !important;
+    font-size: 19px !important;
+    font-weight: 600 !important;
+  }
+  body.positions-active #screen .quantity-entry .quantity-mode-chip,
+  body.positions-active #screen .quantity-entry .inline-quantity {
+    font-size: 15px !important;
+  }
+}
+
+
+/* Verified narrow-phone option contract fit: keep the full contract visible beside P/L. */
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-contract-name {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    font-size: clamp(12px, 3.7vw, 16px) !important;
+    letter-spacing: -0.025em !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+  }
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker,
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+    flex-shrink: 0 !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: nowrap !important;
+  }
+}
+@media (max-width: 380px) {
+  body.positions-active #screen .position-first-line .inline-contract-name {
+    font-size: 12px !important;
+    letter-spacing: -0.035em !important;
+  }
+}
+
+/* Approved: match the active option contract line to the reference typography only. */
+body.positions-active #screen .position-first-line .inline-contract-name,
+body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker,
+body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
+}
+
+/* Approved: darken the NIFTY contract line and keep its full text reference-matched. */
+body.positions-active #screen .position-first-line .inline-contract-name,
+body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker,
+body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+  color: #252832 !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
+}
+
+/* Keep an exited stock title the same size and weight as its open-position title. */
+body.positions-active #screen .closed-position-name {
+  color: #171a20 !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 27px !important;
+  letter-spacing: normal !important;
+}
+
+/* Approved: keep all option ticker names prominent on active and exited trades. */
+body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker {
+  color: #171a20 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  letter-spacing: normal !important;
+}
+body.positions-active #screen .closed-position-name .contract-ticker {
+  color: #171a20 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 17px !important;
+  letter-spacing: normal !important;
+}
+
+/* Approved: give expiry, strike and option type a subtle weight and contrast increase. */
+body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+  color: #555a63 !important;
+  font-size: 17px !important;
+  font-weight: 500 !important;
+  letter-spacing: normal !important;
+}
+body.positions-active #screen .closed-position-name .contract-details {
+  color: #555a63 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 17px !important;
+  margin-left: 0 !important;
+  letter-spacing: normal !important;
+}
+
+/* After exit, keep the realized P&L the same size, weight, position, and color as the open-row P&L. */
+@media (max-width: 576px) {
+  body.positions-active #screen .closed-position-pnl {
+    box-sizing: border-box !important;
+    height: 27px !important;
+    min-height: 27px !important;
+    line-height: 27px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    transform: translateY(5px) !important;
+  }
+  body.positions-active #screen .closed-position-pnl.positive {
+    color: #198d77 !important;
+  }
+  body.positions-active #screen .closed-position-pnl.negative {
+    color: #b95359 !important;
+  }
+}
+
+/* Approved Change 2: tighten Lots/Qty label spacing and match reference number appearance. */
+body.positions-active #screen .quantity-entry {
+  gap: 2px !important;
+}
+body.positions-active #screen .quantity-entry .quantity-mode-chip,
+body.positions-active #screen .quantity-entry .inline-quantity {
+  box-sizing: border-box !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  font-weight: 450 !important;
+  line-height: 24px !important;
+  height: 27px !important;
+  min-height: 27px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+body.positions-active #screen .quantity-entry .quantity-mode-chip {
+  display: flex !important;
+  align-items: center !important;
+  font-weight: 450 !important;
+}
+body.positions-active #screen .quantity-entry .inline-quantity {
+  font-weight: 450 !important;
+  font-size: 15px !important;
+  color: #626873 !important;
+  text-align: left !important;
+}
+
+/* Mobile-only: visually balance the quantity number with the Lots/Qty label. */
+@media (max-width: 576px) {
+  body.positions-active #screen .position-row .lot-average {
+    column-gap: 0 !important;
+  }
+  body.positions-active #screen .quantity-entry .quantity-mode-chip {
+    font-size: 14.5px !important;
+    color: #252b34 !important;
+  }
+  body.positions-active #screen .quantity-entry .inline-quantity {
+    font-size: 14.5px !important;
+    color: #252b34 !important;
+  }
+  body.positions-active #screen .position-row .lot-average label,
+  body.positions-active #screen .position-row .inline-average,
+  body.positions-active #screen .position-row .ltp-tap {
+    box-sizing: border-box !important;
+    height: 27px !important;
+    min-height: 27px !important;
+    line-height: 24px !important;
+    font-size: 14.5px !important;
+    font-weight: 450 !important;
+  }
+  body.positions-active #screen .position-row .ltp-tap span {
+    font-size: inherit !important;
+    line-height: 24px !important;
+    font-weight: 450 !important;
+  }
+  body.positions-active #screen .position-row .dot-separator {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    align-self: center !important;
+    margin-left: 0 !important;
+    margin-right: 5px !important;
+    height: 27px !important;
+    font-size: 18px !important;
+    line-height: 24px !important;
+    transform: translateY(1px) !important;
+  }
+}
+
+/* Keep the lot-size note close to the dynamically sized Product selector. */
+body.positions-active #screen .position-row .position-tags > .product-chip {
+  min-width: 0 !important;
+}
+body.positions-active #screen .position-row .position-tags > .product-chip:not(:last-child) {
+  margin-right: -6px !important;
+}
+body.positions-active #screen .position-row .position-tags > .lot-size-note {
+  pointer-events: none !important;
+}
+
+@media (max-width: 768px) {
+  body.positions-active #screen .position-row .position-tags {
+    column-gap: 0 !important;
+  }
+  body.positions-active #screen .position-row .position-tags > .side-chip + .product-chip {
+    margin-left: 6px !important;
+  }
+  body.positions-active #screen .position-row .position-tags > .product-chip {
+    padding-right: 0 !important;
+  }
+  body.positions-active #screen .position-row .position-tags > .product-chip:not(:last-child) {
+    margin-right: 0 !important;
+  }
+  body.positions-active #screen .position-row .position-tags > .lot-size-note {
+    margin-left: -3px !important;
+  }
+}
+
+/* Keep Avg label/value and LTP typography aligned at every viewport width. */
+body.positions-active #screen .position-row .lot-average label,
+body.positions-active #screen .position-row .inline-average,
+body.positions-active #screen .position-row .ltp-tap {
+  box-sizing: border-box !important;
+  height: 27px !important;
+  min-height: 27px !important;
+  line-height: 24px !important;
+  font-size: 14.5px !important;
+  font-weight: 450 !important;
+}
+body.positions-active #screen .position-row .ltp-tap span {
+  font-size: inherit !important;
+  line-height: 24px !important;
+  font-weight: 450 !important;
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-contract-name {
+    height: 17px !important;
+    min-height: 17px !important;
+    line-height: 17px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-contract-name,
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker,
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-ticker {
+    font-size: 16px !important;
+  }
+  body.positions-active #screen .position-first-line .inline-contract-name .contract-details {
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .row-pnl {
+    height: 27px !important;
+    min-height: 27px !important;
+    line-height: 27px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    transform: translateY(5px) !important;
+  }
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-row {
+    padding: 11px 12px 10px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  body.positions-active #screen .position-first-line .inline-name:not(.inline-contract-name) {
+    color: #171a20 !important;
+    font-family: inherit !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    height: 27px !important;
+    min-height: 27px !important;
+    line-height: 27px !important;
+    letter-spacing: normal !important;
+  }
+}
+
+.auth-gate{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;background:#f4f5f8}.auth-card{width:min(100%,390px);padding:30px 24px;border-radius:16px;background:#fff;box-shadow:0 12px 36px #1f2c4020}.auth-mark{margin-bottom:22px;color:#455fd0;font-size:12px;font-weight:800;letter-spacing:.14em}.auth-card h1{margin:0 0 8px;color:#222831;font-size:25px}.auth-card p{margin:0 0 24px;color:#7e8590;font-size:13px;line-height:1.5}.auth-card label{display:block;margin:0 0 15px;color:#555c68;font-size:11px;font-weight:700;letter-spacing:.04em}.auth-card input{display:block;width:100%;height:46px;margin-top:7px;padding:0 12px;border:1px solid #dce1e8;border-radius:9px;background:#fff;font-size:16px}.auth-card button{width:100%;height:46px;margin-top:5px;border:0;border-radius:8px;background:#4f69e9;color:#fff;font-size:14px;font-weight:700}.auth-card button:disabled{opacity:.55}.auth-card small{display:block;min-height:18px;margin-top:14px;color:#aa3f48;font-size:12px;line-height:1.4}
+.auth-password-label{display:block}.auth-password-row{display:flex;align-items:center;margin-top:7px;border:1px solid #dce1e8;border-radius:9px;background:#fff}.auth-password-row input{flex:1;width:auto;margin-top:0;border:0}.auth-show-password{height:34px;margin:0 8px 0 0;padding:0 8px;border:0;border-radius:6px;background:#f1f3f8;color:#4f69e9;font-size:12px;font-weight:700}.auth-show-password:focus-visible{outline:2px solid #4b70ee;outline-offset:1px}
